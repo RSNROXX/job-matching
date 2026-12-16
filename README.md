@@ -23,12 +23,12 @@ In VS Code / Jupyter, select the kernel **jobmatch**.
 
 ## 2. Data
 
-| File | Source |
-|---|---|
-| `data/raw/raw_resume.csv` | Kaggle, avishekmajhi/resume-dataset (renamed). 8,234 CVs, 10 tech job categories. Download it yourself and place it here. |
-| `data/raw/jds/*.txt` | 8 job descriptions collected from US LinkedIn job posts (Dec 2026). Company names, benefits, salary and legal text removed. File name = job family. |
-| `data/raw/skill_pairs_labelled.csv` | 122 hand-labelled skill pairs for evaluating the skill matcher (C3) |
-| `data/raw/feedback.csv` | 400 AI-generated feedback / recruiter-note texts (C7). Re-create with `python make_feedback.py` |
+| File                                | Source                                                                                                                                              |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `data/raw/raw_resume.csv`           | Kaggle, avishekmajhi/resume-dataset (renamed). 8,234 CVs, 10 tech job categories. Download it yourself and place it here.                           |
+| `data/raw/jds/*.txt`                | 8 job descriptions collected from US LinkedIn job posts (Dec 2026). Company names, benefits, salary and legal text removed. File name = job family. |
+| `data/raw/skill_pairs_labelled.csv` | 122 hand-labelled skill pairs for evaluating the skill matcher (C3)                                                                                 |
+| `data/raw/feedback.csv`             | 400 AI-generated feedback / recruiter-note texts (C7). Re-create with `python make_feedback.py`                                                     |
 
 **Ethics:** emails, URLs and phone numbers in the CVs are masked in `01_data_prep.ipynb`.
 Only the first 4 words of a CV (its job title) are ever printed.
@@ -38,16 +38,16 @@ Only the first 4 words of a CV (its job title) are ever printed.
 Run the notebooks top to bottom, in this order. Each one saves its outputs to `data/processed/` or `models/`,
 and the next one loads them.
 
-| Step | Notebook / script | Component | Runtime (approx.) |
-|---|---|---|---|
-| 1 | `01_data_prep.ipynb` | C1: cleaning, anonymising, sections, labelled pairs, split by candidate | < 1 min |
-| 2 | `02_representation.ipynb` | C2: TF-IDF, 8 word2vec models, pooling comparison, OOV | 10 to 15 min |
-| 3 | `03_skill_matching.ipynb` | C3: skill lexicon, string similarity, precision/recall, skill scores | < 1 min |
-| 4 | `04_ranking.ipynb` | C4: fusion, P@10, R@10, MAP, NDCG@10, MRR, error analysis | < 1 min |
-| 5 | `05_svm.ipynb` | C5: linear SVM from scratch, tuning, loss curves, LinearSVC benchmark, L1 vs L2 | ~2 min |
-| 6 | `06_neural_network.ipynb` | C6: neural network, gradient check, SVM vs NN, scaling, learning curves | ~1 min |
-| 7 | `07_sentiment.ipynb` | C7: sentiment with SVM and NN on TF-IDF and word2vec | < 1 min |
-| 8 | `rank.py` | C8: demo (see below) | < 1 min |
+| Step | Notebook / script         | Component                                                                       | Runtime (approx.) |
+| ---- | ------------------------- | ------------------------------------------------------------------------------- | ----------------- |
+| 1    | `01_data_prep.ipynb`      | C1: cleaning, anonymising, sections, labelled pairs, split by candidate         | < 1 min           |
+| 2    | `02_representation.ipynb` | C2: TF-IDF, 8 word2vec models, pooling comparison, OOV                          | 10 to 15 min      |
+| 3    | `03_skill_matching.ipynb` | C3: skill lexicon, string similarity, precision/recall, skill scores            | < 1 min           |
+| 4    | `04_ranking.ipynb`        | C4: fusion, P@10, R@10, MAP, NDCG@10, MRR, error analysis                       | < 1 min           |
+| 5    | `05_svm.ipynb`            | C5: linear SVM from scratch, tuning, loss curves, LinearSVC benchmark, L1 vs L2 | ~2 min            |
+| 6    | `06_neural_network.ipynb` | C6: neural network, gradient check, SVM vs NN, scaling, learning curves         | ~1 min            |
+| 7    | `07_sentiment.ipynb`      | C7: sentiment with SVM and NN on TF-IDF and word2vec                            | < 1 min           |
+| 8    | `rank.py`                 | C8: demo (see below)                                                            | < 1 min           |
 
 ## 4. Demo (C8)
 
@@ -70,14 +70,29 @@ skills the CV has), `nn_prob` (neural-network shortlist probability), plus match
 ## 6. Project structure
 
 ```
-01_data_prep.ipynb ... 07_sentiment.ipynb   the pipeline (one notebook per component)
-rank.py                                     demo: rank all CVs for a JD
-utils.py                                    shared helpers: text cleaning, ranking metrics, pooling, hash
-skills_lexicon.py                           skill lexicon (72 skills) + "implies" rules
-skill_matcher.py                            C3 matcher packaged for rank.py
-make_feedback.py                            generator for the C7 feedback texts (seed 42)
-decision_log.md                             dated log of decisions, failures and changes
-data/raw/                                   input data
-data/processed/                             outputs of the notebooks (created automatically)
-models/                                     word2vec models, TF-IDF, neural network (created automatically)
+job_matching/
+├── 01_data_prep.ipynb          # C1: cleaning, sections, split, pairs
+├── 02_representation.ipynb     # C2: TF-IDF vs word2vec
+├── 03_skill_matching.ipynb     # C3: lexicon + fuzzy skill matching
+├── 04_ranking.ipynb            # C4: fusion and ranking metrics
+├── 05_svm.ipynb                # C5: linear SVM from scratch
+├── 06_neural_network.ipynb     # C6: neural network vs SVM
+├── 07_sentiment.ipynb          # C7: feedback sentiment
+├── rank.py                     # C8: demo, ranks all CVs for a JD
+├── utils.py                    # shared helpers (cleaning, metrics)
+├── skills_lexicon.py           # 72 skills + "implies" rules
+├── skill_matcher.py            # C3 matcher packaged for rank.py
+├── make_feedback.py            # generates the C7 texts (seed 42)
+├── decision_log.md             # dated log of decisions and changes
+├── requirements.txt            # pinned package versions
+├── README.md
+├── .gitignore
+├── data/
+│   ├── raw/
+│   │   ├── raw_resume.csv      # download from Kaggle (not in repo)
+│   │   ├── jds/                # 8 job descriptions (.txt)
+│   │   ├── skill_pairs_labelled.csv
+│   │   └── feedback.csv
+│   └── processed/              # created by the notebooks
+└── models/                     # created by the notebooks
 ```
