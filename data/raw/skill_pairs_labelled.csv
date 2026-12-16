@@ -1,0 +1,123 @@
+term_a,term_b,same_skill,source
+python,python3,1,constructed
+python,py,1,constructed
+python,pyhton,1,constructed
+scikit-learn,sklearn,1,constructed
+scikit-learn,scikit learn,1,constructed
+sql,mysql,0,constructed
+sql,t-sql,1,constructed
+sql,pl/sql,1,constructed
+java,javascript,0,constructed
+javascript,js,1,constructed
+javascript,java script,1,constructed
+c,c++,0,constructed
+c++,c#,0,constructed
+c#,csharp,1,constructed
+node.js,nodejs,1,constructed
+react,reactjs,1,constructed
+react,redux,0,constructed
+kubernetes,k8s,1,constructed
+kubernetes,kubernets,1,constructed
+postgresql,postgres,1,constructed
+postgresql,mysql,0,constructed
+sql server,mssql,1,constructed
+sql server,mysql,0,constructed
+oracle,mysql,0,constructed
+docker,kubernetes,0,constructed
+aws,azure,0,constructed
+linux,unix,1,constructed
+linux,ubuntu,1,constructed
+windows server,linux,0,constructed
+active directory,ldap,1,constructed
+tcp/ip,tcp ip,1,constructed
+vlan,vlans,1,constructed
+cisco,ccna,1,constructed
+firewall,firwall,1,constructed
+siem,splunk,1,constructed
+agile,scrum,0,constructed
+scrum,kanban,0,constructed
+pmp,itil,0,constructed
+jira,confluence,0,constructed
+git,github,1,constructed
+git,svn,0,constructed
+html,html5,1,constructed
+css,sass,0,constructed
+angular,angularjs,1,constructed
+spring,spring boot,1,constructed
+django,flask,0,constructed
+javascript,typescript,0,constructed
+rest api,restful,1,constructed
+graphql,rest api,0,constructed
+powershell,bash,0,constructed
+.net,asp.net,1,constructed
+nist,iso 27001,0,constructed
+python3.2,python,1,corpus
+asp.net1.1,asp.net,1,corpus
+angualar,angular,1,corpus
+relocating,routing,0,corpus
+fireamp,firewall,0,corpus
+dock,docker,0,corpus
+cssgb,css3,0,corpus
+blush,bash,0,corpus
+rein,redis,0,corpus
+anjularjs,angularjs,1,corpus
+radia,redis,0,corpus
+relies,redis,0,corpus
+springtail,springboot,0,corpus
+nuxtjs,nextjs,0,corpus
+angularjs7,angularjs,1,corpus
+phython,python3,1,corpus
+juran,jira,0,corpus
+angula,angular,1,corpus
+anguar2,angular.js,1,corpus
+angularjsui,angular.js,1,corpus
+csosa,css3,0,corpus
+dhcpv6,dhcp,1,corpus
+myrsol,mysql,0,corpus
+postgre,postgresql,1,corpus
+angualr,angular,1,corpus
+oralce,oracle,1,corpus
+cisci,cisco,1,corpus
+redcap,redhat,0,corpus
+pythonapis,python2,1,corpus
+reacts,reactjs,0,corpus
+junk,junit,0,corpus
+css3.0,css3,1,corpus
+linux4.x,linux,1,corpus
+pglsql,plsql,1,corpus
+firepass,firewall,0,corpus
+scrap,scrum,0,corpus
+spring3.0,springboot,1,corpus
+agil,agile,1,corpus
+restfulfor,restful,1,corpus
+scimitar,scikit,0,corpus
+canto,centos,0,corpus
+reactjsx,react.js,1,corpus
+juris,junit,0,corpus
+iso20000,iso27001,0,corpus
+burgeoning,budgeting,0,corpus
+csar,csharp,0,corpus
+viant,vlan,0,corpus
+resulting,routing,0,corpus
+htnl5,html5,1,corpus
+angularjsmvc,angular.js,1,corpus
+javascriptfor,javascript,1,corpus
+angulerjs,angular,1,corpus
+jama,java,0,corpus
+spacing,spring,0,corpus
+iso9000,iso27001,0,corpus
+postgresql.pl,postgresql,1,corpus
+eigrpv6,eigrp,1,corpus
+scom,scrum,0,corpus
+angular1.2,angularjs,1,corpus
+refactor,react,0,corpus
+metroservers,microservices,0,corpus
+node3,nodejs,0,corpus
+azusa,azure,0,corpus
+vulns,vlans,0,corpus
+suning,spring,0,corpus
+javascriptas,javascript,1,corpus
+angularjs1.5,angular.js,1,corpus
+oracle11i,oracle,1,corpus
+fornwalt,firewall,0,corpus
+siebl,siem,0,corpus

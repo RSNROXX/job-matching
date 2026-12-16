@@ -1,0 +1,37 @@
+Database Administrator - Microsoft SQL Server
+
+We are seeking an experienced Database Administrator (DBA) to support the availability, performance, security, maintenance, and reliability of our Microsoft database platforms and supporting infrastructure.
+
+This role will primarily support our Microsoft SQL Server environment and work closely with IT Infrastructure, Information Security, Application, and Development teams. The ideal candidate will bring strong hands-on SQL Server administration experience along with expertise in database performance, high availability, disaster recovery, security, and automation.
+
+Key Responsibilities
+- Administer, maintain, and support Microsoft SQL Server environments across production, development, testing, and disaster recovery
+- Install, configure, patch, upgrade, and troubleshoot SQL Server instances and associated database services
+- Manage SQL Server databases across physical, virtual, cloud, and hybrid environments
+- Monitor database health, availability, capacity, performance, and resource utilization
+- Perform database maintenance, including index optimization, statistics maintenance, integrity checks, and database cleanup
+- Support database migrations, consolidations, upgrades, and modernization initiatives
+- Design and support database high-availability and disaster-recovery solutions
+- Manage technologies such as SQL Server Always On Availability Groups, failover clustering, and replication
+- Develop and maintain database backup, retention, recovery, RPO and RTO strategies
+- Analyze SQL queries, execution plans, indexes, blocking, deadlocks, and system resource utilization
+- Troubleshoot performance issues across databases, servers, applications, storage, and network dependencies
+- Implement database security standards using least privilege and role-based access controls
+- Manage database authentication, service accounts, roles, permissions, and privileged access
+- Develop PowerShell, T-SQL, and other automation to improve database administration and infrastructure operations
+- Perform root-cause analysis and corrective actions following significant database or infrastructure incidents
+
+Qualifications
+- Bachelor's degree in Computer Science, Information Technology, Information Systems, or a related field, or equivalent professional experience
+- 3-5+ years of experience administering Microsoft SQL Server environments
+- Experience supporting Windows Server environments
+- Experience with SQL Server backup, restoration, recovery, and disaster recovery
+- Strong understanding of database security, authentication, authorization, and permissions
+- Working knowledge of Active Directory and Microsoft Entra ID
+- Experience using T-SQL for database administration and troubleshooting
+- PowerShell scripting experience
+
+Preferred Qualifications
+- Experience with Azure SQL Database, Azure SQL Managed Instance, and SQL Server on Azure VMs
+- Experience with Azure Monitor, Log Analytics, or similar monitoring platforms
+- Microsoft certifications related to Azure, SQL Server, database administration, or cloud infrastructure are preferred

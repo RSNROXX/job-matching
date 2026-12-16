@@ -1,0 +1,98 @@
+"""Skill lexicon for C3: canonical skill -> known aliases (written the way clean_tokens outputs them).
+
+Multi-word aliases use a space, e.g. 'sql server'. Built by hand for the 8 job families,
+with the variants named in the assessment (python/python3/py, scikit-learn/sklearn, sql/mysql, java/javascript).
+"""
+
+SKILLS = {
+    # programming languages
+    'python':      ['python', 'python3', 'python2', 'py', 'python 3', 'python 2'],
+    'java':        ['java', 'java8', 'java 8', 'core java', 'j2ee', 'jee'],
+    'javascript':  ['javascript', 'js', 'java script', 'es6', 'ecmascript'],
+    'typescript':  ['typescript'],
+    'c++':         ['c++', 'cpp'],
+    'c#':          ['c#', 'csharp', 'c sharp'],
+    'php':         ['php'],
+    'bash':        ['bash', 'shell scripting', 'shell script'],
+    'powershell':  ['powershell', 'power shell'],
+    # web
+    'html':        ['html', 'html5'],
+    'css':         ['css', 'css3'],
+    'react':       ['react', 'reactjs', 'react.js'],
+    'angular':     ['angular', 'angularjs', 'angular.js'],
+    'node.js':     ['node.js', 'nodejs', 'node js'],
+    'next.js':     ['next.js', 'nextjs'],
+    'django':      ['django'],
+    'flask':       ['flask'],
+    'fastapi':     ['fastapi', 'fast api'],
+    'spring':      ['spring', 'spring boot', 'springboot', 'spring mvc'],
+    'hibernate':   ['hibernate'],
+    'rest api':    ['restful', 'rest api', 'restful api', 'web service'],
+    'graphql':     ['graphql'],
+    '.net':        ['.net', 'dotnet', 'asp.net'],
+    # data / databases
+    'sql':         ['sql', 't-sql', 'tsql', 'pl/sql', 'plsql'],
+    'mysql':       ['mysql'],
+    'postgresql':  ['postgresql', 'postgres'],
+    'sql server':  ['sql server', 'mssql', 'ms sql', 'microsoft sql server'],
+    'oracle':      ['oracle', 'oracle database'],
+    'mongodb':     ['mongodb', 'mongo'],
+    'redis':       ['redis'],
+    'scikit-learn':['scikit learn', 'sklearn', 'scikit'],
+    'pandas':      ['panda', 'pandas'],
+    'numpy':       ['numpy'],
+    # devops / cloud
+    'git':         ['git', 'github', 'gitlab'],
+    'docker':      ['docker'],
+    'kubernetes':  ['kubernetes', 'k8s'],
+    'ci/cd':       ['ci/cd', 'ci cd', 'jenkins', 'continuous integration'],
+    'aws':         ['aws', 'amazon web service'],
+    'azure':       ['azure', 'microsoft azure'],
+    'linux':       ['linux', 'unix', 'red hat', 'redhat', 'ubuntu', 'centos'],
+    'windows server': ['windows server', 'windows 2008', 'windows 2012'],
+    'active directory': ['active directory', 'azure ad', 'ldap'],
+    'vmware':      ['vmware', 'vsphere', 'esxi'],
+    # networking
+    'tcp/ip':      ['tcp/ip', 'tcp ip', 'tcp', 'ip addressing'],
+    'dns':         ['dns'],
+    'dhcp':        ['dhcp'],
+    'vlan':        ['vlan', 'vlans'],
+    'routing':     ['routing', 'router', 'ospf', 'bgp', 'eigrp'],
+    'switching':   ['switching'],
+    'firewall':    ['firewall'],
+    'cisco':       ['cisco', 'ccna', 'ccnp'],
+    'vpn':         ['vpn'],
+    'wan':         ['wan', 'lan'],
+    'voip':        ['voip'],
+    # security
+    'siem':        ['siem', 'splunk', 'qradar'],
+    'ids/ips':     ['intrusion detection', 'intrusion prevention'],
+    'vulnerability management': ['vulnerability', 'vulnerability assessment', 'vulnerability management', 'nessus'],
+    'penetration testing': ['penetration testing', 'pen testing', 'penetration test'],
+    'incident response': ['incident response', 'incident handling'],
+    'nist':        ['nist'],
+    'iso 27001':   ['iso 27001', 'iso27001'],
+    # project management
+    'agile':       ['agile'],
+    'scrum':       ['scrum', 'scrum master'],
+    'kanban':      ['kanban'],
+    'pmp':         ['pmp'],
+    'itil':        ['itil'],
+    'jira':        ['jira'],
+    'risk management': ['risk management', 'risk assessment'],
+    'budget':      ['budget', 'budgeting'],
+    'stakeholder management': ['stakeholder', 'stakeholder management'],
+    'microservices': ['microservices', 'microservice'],
+    'unit testing': ['unit test', 'unit testing', 'junit', 'pytest', 'tdd'],
+}
+
+# "Knowing A implies knowing B" (one direction only!): MySQL is a kind of SQL,
+# but a JD asking for MySQL is not satisfied by "SQL" in general.
+IMPLIES = {
+    'mysql': ['sql'], 'postgresql': ['sql'], 'sql server': ['sql'], 'oracle': ['sql'],
+    'django': ['python'], 'flask': ['python'], 'fastapi': ['python'], 'scikit-learn': ['python'],
+    'pandas': ['python'], 'numpy': ['python'],
+    'spring': ['java'], 'hibernate': ['java'],
+    'react': ['javascript'], 'angular': ['javascript'], 'node.js': ['javascript'], 'next.js': ['react', 'javascript'],
+    'typescript': ['javascript'], 'kubernetes': ['docker'], 'scrum': ['agile'], 'kanban': ['agile'],
+}

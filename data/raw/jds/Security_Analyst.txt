@@ -1,0 +1,28 @@
+Security Analyst
+
+The Security Analyst monitors system networks for security issues, assists with installing security software, performs analytical and corrective tasks in identifying device and user security compliance, and investigates and recommends remediation for security issues. They support and make recommendations for the implementation of industry-leading practices around cyber risks and participate in activities supporting threat hunting, vulnerability management, and incident response.
+
+Job Duties & Responsibilities
+- Analyze and make recommendations for information security activities such as vulnerability management, application development security, business continuity, networking, risk management, etc.
+- Perform second level incidence response, computer forensics activities, predetermined remediation activities, and end user communication
+- Assess security controls, evaluate security posture of organizational internal controls, make recommendations for refinement and compliance alignment, oversee implementation of controls
+- Analyze and recommend procedures to counter security breaches, anticipating and reducing the likelihood of future security alerts, incidents, and disasters.
+- Monitoring security access and maintaining the relevant data.
+- Conducting vulnerability testing and risk analyses to assess security and performing internal and external security audits. Work with various cross functional teams as part of remediation efforts
+- Analyzing security events to identify the cause and to update incidence responses and disaster recovery plans.
+- Characterize and analyze network traffic to identify anomalous activity and potential threats to network resources.
+- Providing technical and forensic support during investigations into any suspected security incidents in accordance with company security incident handling, reporting and management procedures
+- Performing, reviewing, evaluating, assessing, documenting and communicating the results of security assessments, (e.g., risk assessments, vendor assessments, vulnerability assessments, penetration tests; system or application assessments, etc.)
+
+Basic Qualifications
+- Associate's degree in the computer sciences field or equivalent experience
+- 3+ years professional experience with the following technologies:
+- Microsoft Windows Server & Server grade Linux
+- Microsoft Azure, Office 365, & Active Directory
+- Intrusion Detection Systems (IDS), Intrusion Prevention Systems (IPS), Security Information and Event Management Systems (SIEM)
+- Minimum (2) years previous experience working in a security operations and/or engineering role
+
+Preferred Qualifications
+- Professional Certification(s) in information security, governance, risk and/or compliance (e.g. GSEC, CISA, CompTIA Security+, etc.)
+- Working knowledge of relevant authoritative source material (e.g., PCI, GDPR, CMMC etc.)
+- Working knowledge of relevant industry best practices (e.g., NIST, COBIT, ITIL, ISO 27001 etc.)

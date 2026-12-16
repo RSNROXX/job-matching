@@ -1,0 +1,34 @@
+Network Engineer
+
+In this role, you will assist with evaluating network environments at new sites, gathering site-specific technical information, and validating network and security configurations against established standards.
+
+You will help document existing network infrastructure, connectivity, equipment, configurations, and potential issues that could affect integration costs, project schedules, or enterprise infrastructure. In collaboration with Network Engineering, Enterprise Architecture, and key IT partners, you will help communicate findings and contribute to network planning. You will also help verify that network deployments follow established standards and documented designs.
+
+The ideal candidate will have a foundational understanding of networking concepts, including IP addressing, subnetting, VLANs, routing, switching, wireless networking, firewalls, and basic network troubleshooting. Experience working with network equipment through employment, internships, coursework, certifications, or hands-on lab environments is a plus.
+
+This position is primarily responsible for:
+- Collecting inventories of existing hardware, software, and network systems at new sites
+- Spotting and documenting possible security risks for senior engineers to review
+- Deploying and configuring firewalls, switches, and access points using EA, Security, and IT Operations standards and templates
+- Testing and troubleshooting installed networks
+- Running speed tests and basic security checks, and validating routes on installed networks
+- Supporting pre- and post-installation wireless surveys using Ekahau
+- Coordinating with vendor technicians during site installations and escalating issues as needed
+- Providing first-level troubleshooting for network, VoIP, hardware, and software issues, and escalating complex problems
+- Documenting work in ServiceNow and writing knowledge and how-to articles
+
+Required knowledge:
+- Working knowledge of networking fundamentals: TCP/IP, subnetting, VLANs, routing, switching, DHCP, and DNS
+- Hands-on or lab experience with Cisco or Meraki equipment
+- Basic understanding of wireless networking; familiarity with Ekahau is a plus
+- Basic understanding of firewalls and network security concepts
+- Familiarity with WAN and VoIP concepts is a plus
+- Strong troubleshooting habits and a willingness to learn
+- Experience with a ticketing system (ServiceNow preferred but not required)
+
+Qualifications
+- Bachelor's degree in Computer Science, Network Administration, Information Technology, or a related field, or equivalent education and experience
+- CCNA certification preferred
+- 3-5 years of network engineering experience, or in a related IT role such as help desk, NOC, or desktop support
+- Strong written and verbal communication skills
+- Able to explain technical issues clearly to nontechnical people
