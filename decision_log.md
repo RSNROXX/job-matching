@@ -4,6 +4,8 @@ Working log of what I decided, what I tried, what failed and what I changed. New
 
 ---
 
+## 2026-12-14 (Mon)
+
 ### Planning
 - Read all course material (lecture slides + notebooks) and the assessment PDF. Turned the PDF into a checklist so no requirement gets lost.
 - Noticed that my course notebook on document ranking uses sentence-transformers, which the assessment does not allow. Decided not to reuse that part.
@@ -32,15 +34,6 @@ Working log of what I decided, what I tried, what failed and what I changed. New
 - **Why not all 10:** Front_End_Developer is almost the same job as Web_Developer, and Software_Developer overlaps with Python, Java and Web at once. Giving them their own JD would mostly add label noise. Dropping them **reduces** label noise, it does not remove it: Systems vs Network Administrator and Python vs Web Developer still overlap.
 - Their CVs stay in the corpus as hard "not shortlist" candidates.
 
-### C1 data preparation
-- Removed 67 duplicate CVs (same CV in train and test = leakage) and 43 CVs with fewer than 50 words. Left: **8,124 CVs**.
-- Masked emails, URLs and phone numbers with placeholder tokens. Emails/phones went from (199, 205) to (0, 0).
-- Split each CV into sections (summary, experience, education, skills, other) by finding the section titles. Limitation: a title word used inside a sentence (e.g. "Education Department") can be mistaken for a title.
-- Tokeniser keeps `+`, `#` and `.` inside words so `c++`, `c#` and `node.js` survive.
-- **Tried, failed, changed:** first version used `strip('.')`, which turned `.net` into `net` (colliding with "network"). Changed to `rstrip('.')` so only trailing dots are removed.
-- Lemmatiser treats every word as a noun, so "developed" stays "developed". Accepted as a limitation (a POS tagger would be slower and more complex).
-- Vocabulary size: **66598**
-   
 ### Job descriptions
 - Collected 8 JDs from LinkedIn job posts (US market).
 - **Tried, failed, changed:**
@@ -49,6 +42,19 @@ Working log of what I decided, what I tried, what failed and what I changed. New
   - Rejected 1 "Python" post that was really an AI data-labelling job (rubrics, preference data), which none of my CVs could match.
 - Cleaning: removed company names, benefits, salary, legal/EEO text and duplicated requirement lists (duplicates would be double counted by TF-IDF). Trimmed long posts by **cutting only, never adding text**, to stay within 200 to 400 words.
 - Mapped a post titled "Network Engineer" to the Network_Administrator family (same duties: switches, firewalls, CCNA).
+
+---
+
+## 2026-12-15 (Tue)
+
+### C1 data preparation
+- Removed 67 duplicate CVs (same CV in train and test = leakage) and 43 CVs with fewer than 50 words. Left: **8,124 CVs**.
+- Masked emails, URLs and phone numbers with placeholder tokens. Emails/phones went from (199, 205) to (0, 0).
+- Split each CV into sections (summary, experience, education, skills, other) by finding the section titles. Limitation: a title word used inside a sentence (e.g. "Education Department") can be mistaken for a title.
+- Tokeniser keeps `+`, `#` and `.` inside words so `c++`, `c#` and `node.js` survive.
+- **Tried, failed, changed:** first version used `strip('.')`, which turned `.net` into `net` (colliding with "network"). Changed to `rstrip('.')` so only trailing dots are removed.
+- Lemmatiser treats every word as a noun, so "developed" stays "developed". Accepted as a limitation (a POS tagger would be slower and more complex).
+- Vocabulary size: **66,598**
 
 ### C1 labels and split
 - Label for a (JD, CV) pair = 1 if the CV's category equals the JD's family, otherwise 0. **64,992 pairs, ~11% positive.**
@@ -116,3 +122,8 @@ Working log of what I decided, what I tried, what failed and what I changed. New
 - **Tried, failed, changed:** loading the saved word2vec model in a new script failed, because the model stores the hash function from the notebook. Moved `stable_hash` into `utils.py` and import it before loading.
 - Example: for the Python JD, rank 3 is a Full Stack (Web) Developer with the highest text similarity (0.964), but the NN gives it only 0.35 probability while the Python CVs get about 1.0.
 - Removed a PyTorch warning by loading the network with `weights_only=True`.
+
+### Report and repository
+- First report draft was 13 pages, then 11. Cut text and moved the C2, C3 and C7 result tables to the appendix (key numbers stay in the text) so sections 1 to 7 fit in 5 pages.
+- Added a short interpretation under every output in the notebooks, so each number is explained where it appears.
+- Put the code on GitHub (private) in 3 commits and tagged the submission as `v1.0.0`. Generated data, trained models and the raw CV file are kept out with `.gitignore`.
