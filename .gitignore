@@ -1,0 +1,11 @@
+# Created by running the notebooks (see README run order)
+data/processed/
+models/
+
+# Large raw dataset: download from Kaggle (see README)
+data/raw/raw_resume.csv
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
